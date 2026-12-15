@@ -1,0 +1,54 @@
+module
+
+public import Mathlib
+
+/-!
+# Challenge for the paper
+
+Independent statements for comparison. The placeholders specify proof obligations.
+See NOTICE for the external statements and contributions.
+-/
+
+@[expose] public section
+noncomputable section
+namespace PlanarCosineSumsClaim
+
+open Real Filter
+open scoped Topology
+
+def wave {N : ℕ} (a θ φ : Fin N → ℝ) (x : ℝ × ℝ) : ℝ :=
+  ∑ i, a i * cos (cos (θ i) * x.1 + sin (θ i) * x.2 + φ i)
+
+def values (N : ℕ) : Set ℝ :=
+  {b | ∃ a θ φ : Fin N → ℝ, Function.Injective θ ∧
+    (∀ i, θ i ∈ Set.Ico 0 π ∧ φ i ∈ Set.Ico 0 π) ∧
+    (∑ i, a i^2) = 1 ∧ sInf (Set.range (wave a θ φ)) = b}
+
+def hex (x : ℝ × ℝ) : ℝ :=
+  (cos x.1 + cos (x.1/2 + √3*x.2/2) + cos (-x.1/2 + √3*x.2/2))/√3
+
+def mean (f : ℝ × ℝ → ℝ) (T : ℝ) :=
+  (∫ x in -T..T, ∫ y in -T..T, f (x,y)) / (2*T)^2
+
+theorem optimum (N : ℕ) (hN : 3 ≤ N) : IsGreatest (values N) (-√3/2) := by
+  sorry
+
+theorem hexagon : IsLeast (Set.range hex) (-√3/2) := by
+  sorry
+
+theorem second_moment {N : ℕ} (a θ φ : Fin N → ℝ) (hi : Function.Injective θ)
+    (ht : ∀ i, θ i ∈ Set.Ico 0 π) (ha : ∑ i, a i ^ 2 = 1)
+    (b r : ℝ) (hr : 0 ≤ r) (h : ∀ z, 0 ≤ b + r * wave a θ φ z) :
+    Tendsto (mean (fun z => b + r * wave a θ φ z)) atTop (𝓝 b) ∧
+    Tendsto (mean (fun z => (b + r * wave a θ φ z)^2)) atTop (𝓝 (b^2+r^2/2)) ∧
+    b^2+r^2/2 ≤ (5/3)*b^2 := by
+  sorry
+
+theorem no_minimum :
+    ∃ a θ φ : Fin 3 → ℝ, Function.Injective θ ∧
+    (∀ i, θ i ∈ Set.Ico 0 π ∧ φ i ∈ Set.Ico 0 π) ∧ (∑ i, a i^2) = 1 ∧
+    sInf (Set.range (wave a θ φ)) = -√3 ∧ ¬∃ x, ∀ y, wave a θ φ x ≤ wave a θ φ y := by
+  sorry
+
+end PlanarCosineSumsClaim
+end

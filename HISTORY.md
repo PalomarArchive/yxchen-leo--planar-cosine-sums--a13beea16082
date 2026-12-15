@@ -1,0 +1,14 @@
+# Version history
+
+## 1.0.0 · 16 December 2026
+
+First repository edition of *The optimal infimum of a planar cosine sum*.
+
+- Included the article, its TeX sources, bibliography and PDF.
+- Reorganized the [standalone version](https://github.com/yxchen-leo/open-math-agents/tree/344f1035f5f452ac63df7271c663255e13bd86f4/research/mo-209236) for Lean 4.35.0 with pinned Mathlib dependencies.
+- Separated 4 independently stated proof obligations from the proofs. The [theorem map](docs/theorem-map.md) locates 26 audited declarations.
+- Added reproducible computations, source packaging, theorem comparison, kernel replay and a GitHub workflow.
+
+The modules exhibit a maximizing configuration for each allowed number of directions, treat an infimum without a minimum, and establish spatial moment limits and equality. The proof of the bound uses exact finite averages. The spatial limit statements use integrals.
+
+See the [earlier platform submission](https://github.com/lefttosolve2/open-math-agents/pull/292928) and the [record of contributions](docs/contributions.md).

@@ -1,0 +1,26 @@
+\documentclass[11pt,reqno,oneside]{amsart}
+\input{macros}
+\hypersetup{pdftitle={The optimal infimum of a planar cosine sum},
+pdfsubject={Classical Analysis and ODEs},
+pdfkeywords={monochromatic waves, trigonometric sums, Helmholtz equation, hexagonal lattice}}
+\title[The optimal infimum of a planar cosine sum]{The optimal infimum of a planar cosine sum}
+\author{Chen Yanxi}
+\date{December 16, 2026\qquad\textcopyright\ 2026 Chen Yanxi. All rights reserved}
+\subjclass[2020]{Primary 42A05. Secondary 26D05, 35J05}
+\keywords{monochromatic waves, trigonometric sums, Helmholtz equation, hexagonal lattice}
+\begin{document}
+\begin{abstract}
+We consider a weighted sum of $N$ plane waves with unit frequencies, distinct unoriented directions and real coefficients of Euclidean norm one. For every $N\ge3$, the largest possible infimum of the sum on the plane is $-\sqrt3/2$. Three equal cosines in a hexagonal configuration attain the bound. An equivalent sharp inequality bounds the spatial second moment of a nonnegative constant plus a monochromatic wave by $5/3$ times the squared mean. The proof combines a gradient estimate for the Helmholtz equation with two-point averages along a lattice of periods. The extremal statement, the moment bound and an example with no attained minimum are formalized in Lean~4.
+\end{abstract}
+\maketitle
+
+\input{sections/01-extremum}
+\input{sections/02-gradient}
+\input{sections/03-period-lattice}
+\input{sections/04-two-points}
+\input{sections/05-large-class}
+\input{sections/06-moments}
+\input{sections/07-arithmetic}
+\input{sections/08-formalization}
+\input{references}
+\end{document}

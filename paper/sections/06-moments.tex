@@ -1,0 +1,35 @@
+\section{The moment contradiction}\label{s:moment}
+For each class use the notation of Section~\ref{s:large}, writing $\ell=abc$ and $P=(a^4+b^4+c^4)/9$. Triples of unit vectors with zero sum form equilateral configurations, because each pair has inner product $-1/2$. Four unit vectors with zero sum pair into opposites. Indeed, if two do not sum to zero then their nonzero midpoint determines their chord, and the negated remaining pair has the same midpoint.
+
+\subsection*{Third and fourth moments}
+Only zero frequencies survive averaging. Expansion gives
+\[
+ \E f^3=\tfrac49\sum_{\rm classes}x^3\ell\cos\Big(\sum_j\eta_j\Big),
+ \qquad \E f^4=\tfrac43-\tfrac23\sum_{\rm classes}x^4P .
+\]
+For the cubic, each equilateral triple with three distinct terms gives six permutations and two orientations. For the fourth moment, $\E\cos^4=3/8$ for each phase and the product of two squared cosines on different lines has mean $1/4$. Thus
+\[
+ \mathcal M\le\sum_{\rm classes}x^2\left(\tfrac23 x^2P+\tfrac{28}{27}x\ell\right).
+\]
+Since $a^2+b^2+c^2=3$, the inequality
+$(a^2b^2+b^2c^2+c^2a^2)^2\ge3a^2b^2c^2(a^2+b^2+c^2)$ gives $P\le1-2\ell/3$. Hence the quantity in parentheses is bounded by
+\[
+ J=\tfrac23x^2+\tfrac49 x(7/3-x)\ell.
+\]
+
+\subsection*{A uniform estimate below the required threshold}
+If $x\le2/3$, then $\ell\le1$ by the arithmetic-geometric mean inequality, whence $J\le64/81$. Consider $2/3\le x\le0.8$. Applying the same inequality to $ab,bc,ca$ gives
+\[
+ \ell\le\left(\frac{3w^2-1}{2}\right)^{3/2}\le\max(2/3,4w-3).
+\]
+The middle expression is increasing on $[1/\sq,1]$ and at $11/12$ is less than $2/3$. It is convex on $[11/12,1]$, so the line through $(11/12,2/3)$ and $(1,1)$ bounds it above there.
+
+If $\ell\le2/3$, then again $J\le64/81$ by substitution at $x=0.8$. Otherwise $x\ell\le4p-3x$. Let $L(x)=0.33+0.505x$, the line through $(2/3,2/3)$ and $(0.8,0.734)$. The quadratic
+\[
+ (1-L)(1-0.965L)-13(1-x^2)/60
+\]
+is convex and negative at both endpoints. By \eqref{eq:mass} and monotonicity in $p$, this gives $p<L(x)$. Therefore
+\[
+ J\le\tfrac23x^2+\tfrac49(7/3-x)(4L(x)-3x)<0.795 .
+\]
+The intermediate quadratic is convex and both endpoint values are below $0.795$. Since $\sum x^2=1$, we have $\mathcal M<0.795$, contradicting \eqref{eq:force}. This proves the upper bound and completes the proof of Theorem~\ref{t:opt}.

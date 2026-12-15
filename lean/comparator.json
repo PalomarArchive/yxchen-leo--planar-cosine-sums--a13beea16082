@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PlanarCosineSumsClaim.optimum",
+    "PlanarCosineSumsClaim.hexagon",
+    "PlanarCosineSumsClaim.second_moment",
+    "PlanarCosineSumsClaim.no_minimum"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

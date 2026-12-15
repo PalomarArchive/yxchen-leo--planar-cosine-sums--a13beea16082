@@ -1,0 +1,132 @@
+{
+  "modules": [
+    {
+      "module": "PlanarCosineSums.Directions",
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    {
+      "module": "PlanarCosineSums.FiniteMeans",
+      "imports": [
+        "PlanarCosineSums.Directions"
+      ]
+    },
+    {
+      "module": "PlanarCosineSums.PolynomialBounds",
+      "imports": [
+        "PlanarCosineSums.FiniteMeans"
+      ]
+    },
+    {
+      "module": "PlanarCosineSums.Gradient",
+      "imports": [
+        "PlanarCosineSums.PolynomialBounds"
+      ]
+    },
+    {
+      "module": "PlanarCosineSums.Moments",
+      "imports": [
+        "PlanarCosineSums.Gradient"
+      ]
+    },
+    {
+      "module": "PlanarCosineSums.PeriodLattice",
+      "imports": [
+        "PlanarCosineSums.Moments"
+      ]
+    },
+    {
+      "module": "PlanarCosineSums.Displacements",
+      "imports": [
+        "PlanarCosineSums.PeriodLattice"
+      ]
+    },
+    {
+      "module": "PlanarCosineSums.Orbits",
+      "imports": [
+        "PlanarCosineSums.Displacements"
+      ]
+    },
+    {
+      "module": "PlanarCosineSums.SharpBound",
+      "imports": [
+        "PlanarCosineSums.Orbits"
+      ]
+    },
+    {
+      "module": "PlanarCosineSums.Hexagon",
+      "imports": [
+        "PlanarCosineSums.SharpBound"
+      ]
+    },
+    {
+      "module": "PlanarCosineSums.Optimum",
+      "imports": [
+        "PlanarCosineSums.Hexagon"
+      ]
+    },
+    {
+      "module": "PlanarCosineSums.NoMinimum",
+      "imports": [
+        "PlanarCosineSums.Hexagon"
+      ]
+    },
+    {
+      "module": "PlanarCosineSums.RectMean",
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    {
+      "module": "PlanarCosineSums.SecondMoment",
+      "imports": [
+        "PlanarCosineSums.Optimum",
+        "PlanarCosineSums.RectMean"
+      ]
+    },
+    {
+      "module": "PlanarCosineSums",
+      "imports": [
+        "PlanarCosineSums.SecondMoment",
+        "PlanarCosineSums.NoMinimum"
+      ]
+    },
+    {
+      "module": "Solution",
+      "imports": [
+        "PlanarCosineSums"
+      ]
+    },
+    {
+      "module": "Challenge",
+      "imports": [
+        "Mathlib"
+      ]
+    }
+  ],
+  "additional_theorems": [
+    "OMA.S_mo_209236.main",
+    "HexWave.gradient",
+    "HexWave.small_pair",
+    "HexWave.cubic_pos",
+    "HexWave.dir_mean",
+    "HexWave.min_two",
+    "HexWave.class_small",
+    "HexWave.max_score",
+    "HexWave.all_score",
+    "HexWave.wave_bound",
+    "HexWave.bottom_bound",
+    "HexWave.hex_low",
+    "HexWave.hex_best",
+    "HexWave.Example.optimum",
+    "NonattainingWave.admissible",
+    "NonattainingWave.infimum",
+    "NonattainingWave.no_minimum",
+    "SquareWave.mean_wave",
+    "SquareWave.mean_square",
+    "SquareWave.moments",
+    "SquareWave.sharp_bound",
+    "SquareWave.equality"
+  ]
+}

@@ -1,0 +1,16 @@
+q 622878 millionths
+D 3930 millionths
+h 72 millionths
+A-Gh+xH 6306 millionths
+quadratic majorant gap divided by 1+x 12687 millionths
+cosine comparison quotient 2099342 millionths
+PASS
+PASS polynomial bounds, contact slope and moment threshold
+PASS lattice shells
+PASS three-displacement estimates
+  quadratic endpoint gaps 143/16000 23563/4096000
+PASS large-class estimates
+  quadratic endpoint gaps 1/675 20523/50000000
+  quadratic endpoint gaps 79/16200 413/135000
+PASS moment comparison
+PASS exact computations
