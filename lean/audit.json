@@ -1,0 +1,163 @@
+{
+  "modules": [
+    {
+      "module": "PlanarCosineSums.Directions",
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    {
+      "module": "PlanarCosineSums.FiniteMeans",
+      "imports": [
+        "PlanarCosineSums.Directions"
+      ]
+    },
+    {
+      "module": "PlanarCosineSums.PolynomialBounds",
+      "imports": [
+        "PlanarCosineSums.FiniteMeans"
+      ]
+    },
+    {
+      "module": "PlanarCosineSums.Gradient",
+      "imports": [
+        "PlanarCosineSums.PolynomialBounds"
+      ]
+    },
+    {
+      "module": "PlanarCosineSums.Moments",
+      "imports": [
+        "PlanarCosineSums.Gradient"
+      ]
+    },
+    {
+      "module": "PlanarCosineSums.PeriodLattice",
+      "imports": [
+        "PlanarCosineSums.Moments"
+      ]
+    },
+    {
+      "module": "PlanarCosineSums.Displacements",
+      "imports": [
+        "PlanarCosineSums.PeriodLattice"
+      ]
+    },
+    {
+      "module": "PlanarCosineSums.Orbits",
+      "imports": [
+        "PlanarCosineSums.Displacements"
+      ]
+    },
+    {
+      "module": "PlanarCosineSums.SharpBound",
+      "imports": [
+        "PlanarCosineSums.Orbits"
+      ]
+    },
+    {
+      "module": "PlanarCosineSums.Hexagon",
+      "imports": [
+        "PlanarCosineSums.SharpBound"
+      ]
+    },
+    {
+      "module": "PlanarCosineSums.Optimum",
+      "imports": [
+        "PlanarCosineSums.Hexagon"
+      ]
+    },
+    {
+      "module": "PlanarCosineSums.NoMinimum",
+      "imports": [
+        "PlanarCosineSums.Hexagon"
+      ]
+    },
+    {
+      "module": "PlanarCosineSums.RectMean",
+      "imports": [
+        "Mathlib"
+      ]
+    },
+    {
+      "module": "PlanarCosineSums.SecondMoment",
+      "imports": [
+        "PlanarCosineSums.Optimum",
+        "PlanarCosineSums.RectMean"
+      ]
+    },
+    {
+      "module": "PlanarCosineSums.Attainment",
+      "imports": [
+        "PlanarCosineSums.Optimum"
+      ]
+    },
+    {
+      "module": "PlanarCosineSums.FourierShare",
+      "imports": [
+        "PlanarCosineSums.SecondMoment"
+      ]
+    },
+    {
+      "module": "PlanarCosineSums",
+      "imports": [
+        "PlanarCosineSums.Attainment",
+        "PlanarCosineSums.FourierShare",
+        "PlanarCosineSums.NoMinimum"
+      ]
+    },
+    {
+      "module": "Solution",
+      "imports": [
+        "PlanarCosineSums"
+      ]
+    },
+    {
+      "module": "Challenge",
+      "imports": [
+        "Mathlib"
+      ]
+    }
+  ],
+  "additional_theorems": [
+    "OMA.S_mo_209236.main",
+    "HexWave.gradient",
+    "HexWave.small_pair",
+    "HexWave.cubic_pos",
+    "HexWave.dir_mean",
+    "HexWave.min_two",
+    "HexWave.class_small",
+    "HexWave.max_score",
+    "HexWave.all_score",
+    "HexWave.wave_bound",
+    "HexWave.bottom_bound",
+    "HexWave.hex_low",
+    "HexWave.hex_best",
+    "HexWave.Example.optimum",
+    "NonattainingWave.admissible",
+    "NonattainingWave.infimum",
+    "NonattainingWave.no_minimum",
+    "SquareWave.mean_wave",
+    "SquareWave.mean_square",
+    "SquareWave.moments",
+    "SquareWave.sharp_bound",
+    "SquareWave.equality",
+    "HexWave.gradient_weak",
+    "HexWave.wave_point",
+    "HexWave.exists_point",
+    "HexWave.optimizer_attains",
+    "HexWave.inf_eq_implies_minimum",
+    "HexWave.Example.realization",
+    "HexWave.original_comparison",
+    "HexWave.max_of_minima",
+    "HexWave.max_guarantee",
+    "HexWave.near_upper_bound",
+    "HexWave.two_class_test",
+    "HexWave.hex_origin",
+    "HexWave.hex_not_sign_symmetric",
+    "HexWave.hex_periods",
+    "HexWave.SingleRing.exact_share",
+    "HexWave.SingleRing.share_bound",
+    "HexWave.SingleRing.optimal_share",
+    "SquareWave.recover"
+  ]
+}
