@@ -1,6 +1,6 @@
 # Lean development for MO209236 · v1.1.0
 
-[Overview](../README.md) · [Manuscript](https://github.com/yxchen-leo/planar-cosine-sums/blob/2be49692e72097e6c37bfe41bc7c2011e9312cba/output/pdf/PlanarCosineSums.pdf) · [Statement map](../formalization.yaml)
+[Overview](../README.md) · [Manuscript](https://github.com/yxchen-leo/planar-cosine-sums/blob/4a5c1ca37f8cc30c78ec4d9b4cbe6bc480e0ec0b/output/pdf/PlanarCosineSums.pdf) · [Statement map](../formalization.yaml)
 
 Lean 4.35.0 is fixed by [lean-toolchain](lean-toolchain). [lakefile.toml](lakefile.toml) pins Mathlib to [56a0058](https://github.com/leanprover-community/mathlib4/tree/56a005855ea17e0b0958f73ec801ae140b0a1679). [lake-manifest.json](lake-manifest.json) records the dependency revisions.
 
@@ -12,11 +12,11 @@ Lean 4.35.0 is fixed by [lean-toolchain](lean-toolchain). [lakefile.toml](lakefi
 
 The question and answer intentionally have matching names in separate environments. Import `PlanarCosineSums` to use the library or `Solution` to use the paper-facing declarations. Importing both question and answer in one environment would duplicate the declarations.
 
-The first four targets are unchanged from version 1.0.0. The six new targets distinguish a pointwise witness, attainment at an optimal infimum, direct comparison with the hexagon, optimization of actual minima and guaranteed lower bounds, and the single-circle Fourier corollary. See the [theorem map](https://github.com/yxchen-leo/planar-cosine-sums/blob/2be49692e72097e6c37bfe41bc7c2011e9312cba/docs/theorem-map.md).
+The first four targets are unchanged from version 1.0.0. The six new targets distinguish a pointwise witness, attainment at an optimal infimum, direct comparison with the hexagon, optimization of actual minima and guaranteed lower bounds, and the single-circle Fourier corollary. See the [theorem map](https://github.com/yxchen-leo/planar-cosine-sums/blob/4a5c1ca37f8cc30c78ec4d9b4cbe6bc480e0ec0b/docs/theorem-map.md).
 
 ## Check locally
 
-Run `lake exe cache get` and `lake build` here. The question module produces 10 expected placeholder warnings. In the [full source release](https://github.com/yxchen-leo/planar-cosine-sums/tree/2be49692e72097e6c37bfe41bc7c2011e9312cba) run `python scripts/check_lean.py` to reconstruct the modules in fresh storage, compare the theorem statements and replay the exported dependencies. See the [reproduction guide](https://github.com/yxchen-leo/planar-cosine-sums/blob/2be49692e72097e6c37bfe41bc7c2011e9312cba/docs/reproducibility.md) for the trust assumptions and the optional Linux command.
+Run `lake exe cache get` and `lake build` here. The question module produces 10 expected placeholder warnings. In the [full source release](https://github.com/yxchen-leo/planar-cosine-sums/tree/4a5c1ca37f8cc30c78ec4d9b4cbe6bc480e0ec0b) run `python scripts/check_lean.py` to reconstruct the modules in fresh storage, compare the theorem statements and replay the exported dependencies. See the [reproduction guide](https://github.com/yxchen-leo/planar-cosine-sums/blob/4a5c1ca37f8cc30c78ec4d9b4cbe6bc480e0ec0b/docs/reproducibility.md) for the trust assumptions and the optional Linux command.
 
 ## Module order
 

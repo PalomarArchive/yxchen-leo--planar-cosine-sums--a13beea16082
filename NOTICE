@@ -1,5 +1,5 @@
 The optimal infimum of a planar cosine sum
-Lean formalization, derived from version 1.1.0
+Lean formalization of manuscript revision 1.1.0, repository release v1.1.1
 
 Copyright 2026 Chen Yanxi for the new material.
 All files in this snapshot are distributed under the Apache License, Version 2.0.
@@ -27,4 +27,4 @@ actual point and adds attainment, Fourier and auxiliary results, adapting
 the earlier proof and its subsequent supplement. The original contributors
 retain credit for their respective work.
 OpenAI Codex (GPT-6) was used extensively. See the contributor record at
-https://github.com/yxchen-leo/planar-cosine-sums/blob/2be49692e72097e6c37bfe41bc7c2011e9312cba/docs/contributions.md
+https://github.com/yxchen-leo/planar-cosine-sums/blob/4a5c1ca37f8cc30c78ec4d9b4cbe6bc480e0ec0b/docs/contributions.md
